@@ -5,7 +5,7 @@ export default defineConfig({
   root: path.join(__dirname, "docs"),
   outDir: "dist",
   search: false,
-  title: "知识库",
+  title: "半故",
   description: "A multilingual Rspress documentation site.",
   lang: "zh",
   icon: "/rspress-icon.png",
@@ -17,7 +17,7 @@ export default defineConfig({
     {
       lang: "zh",
       label:"简体中文",
-      title: "知识库"
+      title: "半故"
     }
   ]
 })
